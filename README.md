@@ -13,8 +13,8 @@ Forgot Password
 Change Password
 Multi-store SaaS architecture
 Store-specific dashboards
-
  Dashboard
+
 View important business KPIs at a glance.
 
 Total Products
@@ -51,9 +51,10 @@ Supplier
 Current Quantity
 Stock Limits
 Availability Status
-
  Product Search
+
 Search products using:
+
 Product Name
 Barcode
 Category
@@ -61,7 +62,7 @@ Brand
 
 View detailed product information instantly.
 
-Price History
+ Price History
 
 Track historical price changes.
 
@@ -71,8 +72,8 @@ Interactive Line Charts
 Historical Selling Price
 Cost Price Changes
 Price Trend Analysis
-
  Sales History
+
 Analyze product performance with:
 
 Daily Sales
@@ -83,7 +84,7 @@ Revenue Analysis
 Units Sold
 Average Daily Sales
 Best Selling Days
-Purchase History
+ Purchase History
 
 Maintain supplier records.
 
@@ -161,7 +162,7 @@ Recommendation
 
 Order 120 Units within 5 Days
 
-Product Forecast Table
+ Product Forecast Table
 
 A professional table displaying:
 
@@ -178,8 +179,8 @@ Filtering
 Pagination
 CSV Export
 PDF Export
+ Business Insights
 
-Business Insights
 Automatically generated insights include:
 
 Top Selling Products
@@ -191,24 +192,25 @@ Best Selling Month
 Best Selling Day
 High Demand Products
 Low Demand Products
+ Reports
 
-Reports
 Generate downloadable reports.
 
 Supported formats:
+
 PDF
 CSV
 Excel
 
 Available reports:
+
 Sales Report
 Inventory Report
 Forecast Report
 Product Performance
 Price History
 Reorder Report
-
-Admin Panel
+ Admin Panel
 
 Manage:
 Employees
@@ -218,8 +220,7 @@ Products
 Store Information
 Database Backup
 Data Restore
-
-User Interface
+ User Interface
 Modern Dashboard
 Responsive Design
 Sidebar Navigation
@@ -229,8 +230,7 @@ Light Mode
 Dark Mode
 Mobile Friendly
 
-Machine Learning Pipeline
-
+ Machine Learning Pipeline
 Historical Data
        │
        ▼
@@ -254,7 +254,7 @@ Demand Forecast
        ▼
 Inventory Recommendation
 
-Tech Stack
+ Tech Stack
 Frontend
 React.js
 Tailwind CSS
@@ -279,7 +279,7 @@ Docker
 Render / Railway / AWS
 Nginx
 
-Project Structure
+ Project Structure
 AI-Retail-Forecasting/
 │
 ├── frontend/
@@ -295,8 +295,7 @@ AI-Retail-Forecasting/
 ├── README.md
 ├── requirements.txt
 └── docker-compose.yml
-
-Future Improvements:
+ Future Improvements
 Multi-Branch Support
 Supplier Portal
 Customer Analytics
@@ -309,8 +308,19 @@ Email Notifications
 OCR Invoice Scanner
 Sales Anomaly Detection
 Dynamic Pricing Recommendations
+ Screenshots
 
-Contributing
+Add screenshots of:
+
+Login Page
+Dashboard
+Product Management
+Sales History
+Price History
+Forecast Dashboard
+Inventory Recommendation
+Reports
+ Contributing
 
 Contributions are welcome!
 

@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Retail Inventory & Sales Forecasting Platform",
+  "description": "Multi-store SaaS with Prophet & LSTM sales forecasting, automated AI reorder recommendations, and retail inventory ERP analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
