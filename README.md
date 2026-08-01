@@ -5,6 +5,10 @@ The AI Smart Retail Inventory & Sales Forecasting SaaS Platform is an intelligen
 
 Each store has its own secure account and isolated database, ensuring complete privacy. The system learns from historical sales, pricing, and inventory data to predict future demand and recommend the optimal time and quantity for reordering products.
 
+
+LINK: https://ai-smart-retail-inventory-sales-for.vercel.app/
+
+ 
  Features
  Authentication
 Store Registration
